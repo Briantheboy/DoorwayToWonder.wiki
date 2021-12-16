@@ -1,3 +1,7 @@
+Please note, this map originally started out as the map “Chunckles D. Drops in on a Grommit”. This page manly focuses on how I improved 2 of the areas from “Chunckles D.” to fit in with the rest of “Doorway to Wonder”.
+
+
+
 **1.) Secret Bathroom Area**
 
 This secret bathroom area was one of the few areas transferred over from “Chunckles D”. I was so proud of the room’s architecture that I knew I couldn’t let it go to waste. One of the things I’m most proud about in the newest rendition of this room is the texture work for the walls. In the original version of this room, the bathroom looked very clean and sanitary. Nothing about it came off as spooky or dangerous. Obviously, this isn’t exactly what I’d want when I’m trying to design a tense/dangerous map in a FPS, so I began searching for textures that could help me out. This “torn wallpaper” texture I found really does the room justice. Pair it up with some of the room’s lights flickering, and I’ve got myself a really creepy/unkempt room in my map.
